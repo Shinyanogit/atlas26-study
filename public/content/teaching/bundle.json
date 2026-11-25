@@ -1,0 +1,30 @@
+{
+  "defaultCase": "a",
+  "learnCases": [
+    {
+      "key": "a",
+      "label": "Case 1",
+      "modelBytes": 3043449,
+      "modelSha256": "da51a00af9330613808a7ed59dff118db183af29f7a7629d399f974efaa14ff8",
+      "preview": {
+        "modelBytes": 152394,
+        "modelSha256": "4c3d5e4329bc457356fe84ee28008e48ae0fc7c0166d39a3d5e71eb5b642d4aa"
+      },
+      "teachingSha256": "c5fc30c353fa040c66652e567b6f2ad6a88e69a5cf1b903c27f42c9f3b066d05"
+    },
+    {
+      "key": "b",
+      "label": "Case 2",
+      "modelBytes": 1098842,
+      "modelSha256": "275b1e417ed9a5a26d5b5e9e1c390329662ee2c0d1ce17197cec1bf45b13e83f",
+      "preview": {
+        "modelBytes": 94019,
+        "modelSha256": "22c9c9fece7dff1767e910ed382a522c24e60aaae7c88c87a0a88ee6362542d0"
+      },
+      "teachingSha256": "d35f5646fecf18dfbcaefd9debd5e255688a94b1d683591542b935f4d7bea01a"
+    }
+  ],
+  "namingVersion": "axel.2026-11-03.scheme26.wallfirst.names.v2",
+  "schemaVersion": "atlas26.study.teaching-bundle.v1",
+  "teachingVersion": "learn-draft-10"
+}

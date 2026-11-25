@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "atlas26.study.static-content.v1",
+  "release": "atlas26-study pilot-422/2026-11-07a learn-draft-10",
+  "teaching": "bundle",
+  "teachingModel": false,
+  "overlay": true,
+  "practice": true,
+  "practiceOverlay": true
+}

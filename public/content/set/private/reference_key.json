@@ -1,0 +1,279 @@
+{
+ "schemaVersion": "atlas26.study.reference-key.v1",
+ "setId": "pilot-422",
+ "setVersion": "2026-11-07a",
+ "namingVersion": "axel.2026-11-03.scheme26.wallfirst.names.v2",
+ "referenceVersion": "2026-10-30b",
+ "targets": [
+  {
+   "targetId": "CT-01-t01",
+   "referenceRegionId": 312,
+   "compilerRegionId": 312,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t02",
+   "referenceRegionId": 221,
+   "compilerRegionId": 221,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t03",
+   "referenceRegionId": 212,
+   "compilerRegionId": 212,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t04",
+   "referenceRegionId": 231,
+   "compilerRegionId": 231,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t05",
+   "referenceRegionId": 113,
+   "compilerRegionId": 113,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t06",
+   "referenceRegionId": 214,
+   "compilerRegionId": 214,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t07",
+   "referenceRegionId": 122,
+   "compilerRegionId": 122,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t08",
+   "referenceRegionId": 321,
+   "compilerRegionId": 321,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t01",
+   "referenceRegionId": 231,
+   "compilerRegionId": 231,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t02",
+   "referenceRegionId": 132,
+   "compilerRegionId": 132,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t03",
+   "referenceRegionId": 221,
+   "compilerRegionId": 221,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t04",
+   "referenceRegionId": 213,
+   "compilerRegionId": 213,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t05",
+   "referenceRegionId": 331,
+   "compilerRegionId": 331,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t06",
+   "referenceRegionId": 232,
+   "compilerRegionId": 232,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t07",
+   "referenceRegionId": 114,
+   "compilerRegionId": 114,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t08",
+   "referenceRegionId": 322,
+   "compilerRegionId": 322,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t09",
+   "referenceRegionId": 213,
+   "compilerRegionId": 213,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t10",
+   "referenceRegionId": 131,
+   "compilerRegionId": 131,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t11",
+   "referenceRegionId": 111,
+   "compilerRegionId": 111,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t12",
+   "referenceRegionId": 112,
+   "compilerRegionId": 112,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t13",
+   "referenceRegionId": 222,
+   "compilerRegionId": 222,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t14",
+   "referenceRegionId": 133,
+   "compilerRegionId": 133,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CT-01-t15",
+   "referenceRegionId": 141,
+   "compilerRegionId": 141,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t09",
+   "referenceRegionId": 121,
+   "compilerRegionId": 121,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t10",
+   "referenceRegionId": 212,
+   "compilerRegionId": 212,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t11",
+   "referenceRegionId": 123,
+   "compilerRegionId": 123,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t12",
+   "referenceRegionId": 211,
+   "compilerRegionId": 211,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t13",
+   "referenceRegionId": 311,
+   "compilerRegionId": 311,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t14",
+   "referenceRegionId": 223,
+   "compilerRegionId": 223,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "CMR-01-t15",
+   "referenceRegionId": 124,
+   "compilerRegionId": 124,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "author_confirmed",
+   "reviewNote": "",
+   "qc": {}
+  }
+ ]
+}

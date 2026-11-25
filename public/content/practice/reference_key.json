@@ -1,0 +1,54 @@
+{
+ "schemaVersion": "atlas26.study.reference-key.v1",
+ "setId": "practice-5",
+ "setVersion": "2026-11-05a",
+ "namingVersion": "axel.2026-11-03.scheme26.wallfirst.names.v2",
+ "referenceVersion": "2026-10-31c",
+ "targets": [
+  {
+   "targetId": "PRACTICE-01-t01",
+   "referenceRegionId": 331,
+   "compilerRegionId": 331,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "unreviewed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "PRACTICE-01-t02",
+   "referenceRegionId": 113,
+   "compilerRegionId": 113,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "unreviewed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "PRACTICE-01-t03",
+   "referenceRegionId": 222,
+   "compilerRegionId": 222,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "unreviewed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "PRACTICE-01-t04",
+   "referenceRegionId": 214,
+   "compilerRegionId": 214,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "unreviewed",
+   "reviewNote": "",
+   "qc": {}
+  },
+  {
+   "targetId": "PRACTICE-02-t01",
+   "referenceRegionId": 211,
+   "compilerRegionId": 211,
+   "referenceBasis": "model_derived",
+   "reviewStatus": "unreviewed",
+   "reviewNote": "",
+   "qc": {}
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "atlas26-study",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "check:content": "node scripts/check-content.mjs public/content",
+    "dev": "VITE_STUDY_SERVER=1 vite",
+    "build": "npm run check:content && tsc -b && VITE_STUDY_SERVER=1 vite build && ATLAS26_BUILD=viewer VITE_STUDY_URL=/ vite build && cp public/atlas26-mark.svg dist/viewer/",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "@zip.js/zip.js": "^2.8.26",
+    "lucide-react": "^1.24.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "three": "^0.185.1",
+    "three-mesh-bvh": "^0.9.11",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "tailwindcss": "^4.3.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1",
+    "vitest": "^4.0.14"
+  }
+}
